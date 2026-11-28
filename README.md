@@ -3,6 +3,8 @@
 Battlegrounds dinâmico e **free to play** no Roblox, sem pagar pra ter vantagem.
 Um fan game que junta vários mundos de animes e jogos, com tema de gladiador.
 
+▶️ **[Jogar no Roblox](https://www.roblox.com/pt/games/117292426759599/GLAD)** · 📺 [YouTube](https://www.youtube.com/@GolpaoDev) · 💬 [Discord](https://discord.gg/2P4SyYkG4K)
+
 > Este repositório é a vitrine e o devlog do jogo. O código fica em repositório privado.
 
 ## ✨ Destaques
